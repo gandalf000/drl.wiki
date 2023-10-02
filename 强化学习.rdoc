@@ -17,3 +17,6 @@ RL的主要角色是代理和环境。环境是代理生活并与之交互的世
 * 不同的回报公式(different formulations of return)
 * RL优化问题（the RL optimization problem）
 * 值函数(value functions)
+== 状态与观测
+
+
